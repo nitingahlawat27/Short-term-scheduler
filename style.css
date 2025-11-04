@@ -1,0 +1,168 @@
+/* General Body and Font Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #2c3e50;
+    margin: 0;
+}
+
+.subtitle {
+    color: #7f8c8d;
+    font-size: 1.1em;
+}
+
+/* Card Styling for Sections */
+.card {
+    background: #fdfdfd;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+h2, h3 {
+    color: #34495e;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+thead {
+    background-color: #3498db;
+    color: #ffffff;
+}
+
+thead th {
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Summary Metrics Styling */
+.summary-metrics {
+    text-align: center;
+    margin-top: 25px;
+    padding: 15px;
+    background: #ecf0f1;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.summary-metrics p {
+    margin: 0;
+    font-size: 1.1em;
+    color: #2c3e50;
+}
+
+/* Gantt Chart Styling */
+.gantt-chart-container {
+    position: relative;
+    padding-left: 20px; /* Space for the "0" start time */
+    margin-top: 20px;
+}
+
+.gantt-chart {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 50px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+    overflow: hidden; /* Ensures inner blocks conform to border radius */
+}
+
+.gantt-block {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1em;
+    height: 100%;
+    border-right: 1px solid #ffffff;
+    box-sizing: border-box;
+}
+
+.gantt-block:last-child {
+    border-right: none;
+}
+
+/* Process-specific colors - uses modulo to cycle through colors */
+.p1 { background-color: #e74c3c; } /* Red */
+.p2 { background-color: #2ecc71; } /* Green */
+.p3 { background-color: #3498db; } /* Blue */
+.p0 { background-color: #f1c40f; } /* Yellow */
+
+.gantt-timeline {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    margin-top: 5px;
+}
+
+.gantt-timeline span {
+    text-align: right;
+    font-size: 0.9em;
+    color: #555;
+    padding-right: 2px;
+    box-sizing: border-box;
+}
+
+.start-time {
+    position: absolute;
+    bottom: -5px;
+    left: 15px; /* Aligned with the start of the chart */
+    font-size: 0.9em;
+    color: #555;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 2px solid #e0e0e0;
+    color: #95a5a6;
+}
